@@ -1,4 +1,3 @@
-# ram_256_8_RTL_to_GDSII
 
 # 256×8 RAM — RTL to GDSII Implementation
 
