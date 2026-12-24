@@ -104,7 +104,8 @@ The design met the specified 10 ns clock constraint with no reported setup or ho
 
 ### 2. Clock Tree Synthesis
 
-![Clock Tree](![Uploading final_clocks.webp…]()
+![Clock Tree](<img width="1099" height="1099" alt="final_clocks" src="https://github.com/user-attachments/assets/502a871c-eb1c-4161-8b3c-73a20af490fc" />
+]()
 )
 
 ### 3. Final Routing
