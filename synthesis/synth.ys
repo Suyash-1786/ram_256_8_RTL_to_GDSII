@@ -1,0 +1,10 @@
+read_verilog RAM_design.v
+hierarchy -check -top RAM_design
+proc
+opt
+memory
+synth -top RAM_design
+show -format svg -prefix ram_synthesized
+stat
+write_verilog RAM_design_netlist.v
+write_json RAM_design_netlist.json

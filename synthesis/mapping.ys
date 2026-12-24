@@ -1,0 +1,30 @@
+read_verilog RAM_design.v
+hierarchy -check -top RAM_design
+#process rtl
+proc
+opt
+
+#infer memory
+memory_dff
+memory_collect
+show -format svg -prefix inferred
+
+#convert mem into logic
+memory_map
+opt
+show -format svg -prefix memory_mapped
+
+#map logic using abc
+techmap
+opt
+abc
+clean
+show -format svg -prefix logic_mapped
+
+
+stat
+
+show -format svg -prefix ram_schematic
+
+write_verilog mapped_ram.v
+write_json mapped_ram.json #

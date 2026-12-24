@@ -1,0 +1,8 @@
+read_verilog RAM_design.v
+hierarchy -check -top RAM_design
+synth -top RAM_design -noabc
+dfflibmap -liberty standard_cells.lib
+abc
+clean
+stat -liberty standard_cells.lib
+write_verilog ram_techmapped.v
