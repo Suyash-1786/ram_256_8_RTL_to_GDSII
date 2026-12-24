@@ -98,25 +98,29 @@ The design met the specified 10 ns clock constraint with no reported setup or ho
 
 ### 1. Floorplan and Placement
 
-![Final Placement![Uploading final_clocks.webp…]()
+![Final Placement<img width="1099" height="1099" alt="final_clocks" src="https://github.com/user-attachments/assets/5c9c9d1e-8c7e-47e7-b1f5-8c60111db03d" />
 <img width="1099" height="1099" alt="final_placement" src="https://github.com/user-attachments/assets/25f17396-ba0c-485e-80b7-993cf48e1b09" />
 
 
 ### 2. Clock Tree Synthesis
 
-![Clock Tree](docs/final_clocks.png)
+![Clock Tree](![Uploading final_clocks.webp…]()
+)
 
 ### 3. Final Routing
 
-![Final Routing](docs/final_routing.png)
+![Final Routing](<img width="1099" height="1099" alt="final_routing" src="https://github.com/user-attachments/assets/4f675532-ee23-448a-b0b2-ea49bcff4862" />
+)
 
 ### 4. Final Physical Layout
 
-![Final Layout](docs/final_all.png)
+![Final Layout](<img width="1099" height="1099" alt="final_all" src="https://github.com/user-attachments/assets/533ed13a-1d46-4f18-8412-cb6412980924" />
+)
 
 ### 5. GDSII Layout in KLayout
 
-![GDSII Layout](docs/klayout_screenshot.png)
+![GDSII Layout](<img width="1920" height="1080" alt="Screenshot (705)" src="https://github.com/user-attachments/assets/3e07223c-b48a-40f9-952b-c4edb62aa325" />
+)
 
 *Replace the image paths above with the actual screenshots committed to the repository.*
 
