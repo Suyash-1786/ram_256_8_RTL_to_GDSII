@@ -110,17 +110,20 @@ The design met the specified 10 ns clock constraint with no reported setup or ho
 
 ### 3. Final Routing
 
-![Final Routing](<img width="1099" height="1099" alt="final_routing" src="https://github.com/user-attachments/assets/4f675532-ee23-448a-b0b2-ea49bcff4862" />
+![Final Routing](<img width="1099" height="1099" alt="final_routing" src="https://github.com/user-attachments/assets/d11ba04e-f5ee-4bd6-af53-67cfa5275280" />
+
 )
 
 ### 4. Final Physical Layout
 
-![Final Layout](<img width="1099" height="1099" alt="final_all" src="https://github.com/user-attachments/assets/533ed13a-1d46-4f18-8412-cb6412980924" />
+![Final Layout](<img width="1099" height="1099" alt="final_all" src="https://github.com/user-attachments/assets/738de8dc-ba10-46e8-b3ee-20a61ff29fc7" />
+
 )
 
 ### 5. GDSII Layout in KLayout
 
-![GDSII Layout](<img width="1920" height="1080" alt="Screenshot (705)" src="https://github.com/user-attachments/assets/3e07223c-b48a-40f9-952b-c4edb62aa325" />
+![GDSII Layout](<img width="1920" height="1080" alt="Screenshot (705)" src="https://github.com/user-attachments/assets/b3ffb49d-1f8f-4e36-8e42-97016bc0995e" />
+
 )
 
 *Replace the image paths above with the actual screenshots committed to the repository.*
