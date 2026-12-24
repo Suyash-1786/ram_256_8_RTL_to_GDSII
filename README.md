@@ -98,7 +98,9 @@ The design met the specified 10 ns clock constraint with no reported setup or ho
 
 ### 1. Floorplan and Placement
 
-![Final Placement](docs/final_placement.png)
+![Final Placement![Uploading final_clocks.webp…]()
+<img width="1099" height="1099" alt="final_placement" src="https://github.com/user-attachments/assets/25f17396-ba0c-485e-80b7-993cf48e1b09" />
+
 
 ### 2. Clock Tree Synthesis
 
